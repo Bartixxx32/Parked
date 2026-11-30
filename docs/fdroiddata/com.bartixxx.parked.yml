@@ -26,9 +26,16 @@ Builds:
     gradle:
       - yes
 
+  - versionName: 1.6.1
+    versionCode: 18
+    commit: b0fff0c91d15230555684367ba833f5a487d6758
+    subdir: app
+    gradle:
+      - yes
+
 AllowedAPKSigningKeys: 684d25dd4c9b136f304dd2ecb6b1fd6acb776a6cf9b7fb030f8cdfaf5f9f1866
 
 AutoUpdateMode: Version
 UpdateCheckMode: Tags
-CurrentVersion: 1.6.0
-CurrentVersionCode: 17
+CurrentVersion: 1.6.1
+CurrentVersionCode: 18
