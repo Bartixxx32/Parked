@@ -1,0 +1,1 @@
+Novo marcador de localização no mapa: um ponto azul simples em vez do antigo ícone de pessoa. Pequenas melhorias de estabilidade.

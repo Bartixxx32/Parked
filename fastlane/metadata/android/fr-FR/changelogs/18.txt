@@ -1,0 +1,1 @@
+Nouveau repère de position sur la carte : un point bleu épuré à la place de l’ancienne icône de personne. Petites améliorations de stabilité.

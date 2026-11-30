@@ -1,0 +1,1 @@
+Nová značka aktuální polohy na mapě: čistý modrý bod místo staré ikony postavy. Drobná vylepšení stability.

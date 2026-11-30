@@ -1,0 +1,1 @@
+Nieuwe locatiemarkering op de kaart: een strakke blauwe stip in plaats van het oude poppetje. Kleine stabiliteitsverbeteringen.

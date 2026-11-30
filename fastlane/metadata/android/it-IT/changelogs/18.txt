@@ -1,0 +1,1 @@
+Nuovo indicatore di posizione sulla mappa: un punto blu pulito al posto della vecchia icona della persona. Piccoli miglioramenti di stabilità.

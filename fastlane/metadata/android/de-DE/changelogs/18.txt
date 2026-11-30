@@ -1,0 +1,1 @@
+Neue Standortmarkierung auf der Karte: ein klarer blauer Punkt statt des alten Personen-Symbols. Kleine Stabilitätsverbesserungen.

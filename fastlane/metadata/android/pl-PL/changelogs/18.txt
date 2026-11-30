@@ -1,0 +1,1 @@
+Nowy znacznik pozycji na mapie: czysta niebieska kropka zamiast starej ikony ludzika. Drobne poprawki stabilności.
