@@ -1,5 +1,7 @@
 package com.bartixxx.parked.ui.screens
 
+import android.content.Context
+import android.graphics.Bitmap
 import android.graphics.Canvas
 import android.graphics.Color as AndroidColor
 import android.graphics.Paint
@@ -301,6 +303,12 @@ fun MapScreen(
             GpsMyLocationProvider(context),
             mapView,
         ).also { created ->
+            val marker = locationMarkerBitmap(context)
+            created.setPersonIcon(marker)
+            created.setDirectionIcon(marker)
+            created.setPersonAnchor(0.5f, 0.5f)
+            created.setDirectionAnchor(0.5f, 0.5f)
+            created.setDrawAccuracyEnabled(false)
             runCatching { created.enableMyLocation() }
             mapView.overlays.add(0, created)
             locationOverlay = created
@@ -1071,6 +1079,35 @@ private fun InfoChip(text: String, emphasized: Boolean) {
         )
     }
 }
+
+/**
+ * Clean "current location" dot drawn instead of osmdroid's person icon. The
+ * same bitmap fills the direction slot, so a known bearing cannot replace the
+ * dot with the legacy arrow.
+ */
+private fun locationMarkerBitmap(context: Context): Bitmap {
+    val density = context.resources.displayMetrics.density
+    val size = (LOCATION_MARKER_SIZE_DP * density).roundToInt()
+    val bitmap = Bitmap.createBitmap(size, size, Bitmap.Config.ARGB_8888)
+    val canvas = Canvas(bitmap)
+    val center = size / 2f
+    val paint = Paint(Paint.ANTI_ALIAS_FLAG)
+
+    paint.color = LOCATION_MARKER_HALO_COLOR
+    canvas.drawCircle(center, center, LOCATION_MARKER_HALO_RADIUS_DP * density, paint)
+    paint.color = AndroidColor.WHITE
+    canvas.drawCircle(center, center, LOCATION_MARKER_RING_RADIUS_DP * density, paint)
+    paint.color = LOCATION_MARKER_COLOR
+    canvas.drawCircle(center, center, LOCATION_MARKER_CORE_RADIUS_DP * density, paint)
+    return bitmap
+}
+
+private const val LOCATION_MARKER_SIZE_DP = 34f
+private const val LOCATION_MARKER_HALO_RADIUS_DP = 17f
+private const val LOCATION_MARKER_RING_RADIUS_DP = 10.5f
+private const val LOCATION_MARKER_CORE_RADIUS_DP = 8f
+private const val LOCATION_MARKER_COLOR = 0xFF2563EB.toInt()
+private const val LOCATION_MARKER_HALO_COLOR = 0x262563EB
 
 /**
  * Draws every saved spot as an app-styled pin on top of the map. The default osmdroid
