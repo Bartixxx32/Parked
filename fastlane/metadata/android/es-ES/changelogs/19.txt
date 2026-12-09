@@ -1,0 +1,1 @@
+Las rutas a pie ahora abren OsmAnd, Organic Maps u otra app de navegación instalada cuando Google Maps no está disponible. Pequeñas mejoras de estabilidad.

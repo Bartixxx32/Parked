@@ -1,0 +1,1 @@
+Pěší navigace nyní otevře OsmAnd, Organic Maps nebo jinou nainstalovanou navigaci, pokud není k dispozici Google Maps. Drobná vylepšení stability.

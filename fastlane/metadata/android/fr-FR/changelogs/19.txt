@@ -1,0 +1,1 @@
+Les itinéraires à pied ouvrent désormais OsmAnd, Organic Maps ou une autre application de navigation installée si Google Maps est absent. Petites améliorations de stabilité.

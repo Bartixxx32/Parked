@@ -1,0 +1,1 @@
+Fußwege öffnen jetzt OsmAnd, Organic Maps oder eine andere installierte Navigations-App, wenn Google Maps fehlt. Kleine Stabilitätsverbesserungen.

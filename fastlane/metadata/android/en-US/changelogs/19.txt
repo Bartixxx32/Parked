@@ -1,0 +1,1 @@
+Walking directions now open OsmAnd, Organic Maps or another installed navigation app when Google Maps is unavailable. Small stability fixes.

@@ -1,0 +1,1 @@
+Trasa piesza otwiera teraz OsmAnd, Organic Maps lub inną zainstalowaną aplikację nawigacyjną, gdy nie ma Google Maps. Drobne poprawki stabilności.

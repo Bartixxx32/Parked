@@ -20,8 +20,8 @@ android {
         applicationId = "com.bartixxx.parked"
         minSdk = 29
         targetSdk = 36
-        versionCode = 18
-        versionName = "1.6.1"
+        versionCode = 19
+        versionName = "1.6.2"
 
         vectorDrawables {
             useSupportLibrary = true

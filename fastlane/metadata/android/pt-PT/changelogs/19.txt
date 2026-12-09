@@ -1,0 +1,1 @@
+As rotas a pé passam a abrir o OsmAnd, Organic Maps ou outra aplicação de navegação instalada quando o Google Maps não está disponível. Pequenas melhorias de estabilidade.

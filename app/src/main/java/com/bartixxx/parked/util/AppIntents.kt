@@ -119,7 +119,8 @@ object AppIntents {
 
     /**
      * Prefers a native walking navigation intent (Google Maps and compatible
-     * apps) and falls back to web directions, so no Play Services are needed.
+     * apps), then any installed geo: handler such as OsmAnd or Organic Maps,
+     * and finally web directions. No Play Services are required.
      */
     private fun walkTo(context: Context, latitude: Double, longitude: Double): Boolean {
         val native = Intent(
@@ -127,6 +128,12 @@ object AppIntents {
             Uri.parse("google.navigation:q=$latitude,$longitude&mode=w"),
         ).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
         if (start(context, native)) return true
+
+        val geo = Intent(
+            Intent.ACTION_VIEW,
+            Uri.parse("geo:$latitude,$longitude?q=$latitude,$longitude"),
+        ).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
+        if (start(context, geo)) return true
 
         val web = Uri.parse(
             "https://www.google.com/maps/dir/?api=1" +

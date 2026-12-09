@@ -1,0 +1,1 @@
+I percorsi a piedi ora aprono OsmAnd, Organic Maps o un'altra app di navigazione installata quando Google Maps non è disponibile. Piccoli miglioramenti di stabilità.

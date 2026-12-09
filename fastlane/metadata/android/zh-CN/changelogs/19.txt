@@ -1,0 +1,1 @@
+没有 Google 地图时，步行路线现在会打开 OsmAnd、Organic Maps 或其他已安装的导航应用。小幅稳定性改进。

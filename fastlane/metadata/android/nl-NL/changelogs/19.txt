@@ -1,0 +1,1 @@
+Wandelroutes openen nu OsmAnd, Organic Maps of een andere geïnstalleerde navigatie-app als Google Maps ontbreekt. Kleine stabiliteitsverbeteringen.
