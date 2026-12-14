@@ -58,7 +58,12 @@ class WidgetContentTest {
         val content = WidgetContent.from(spot(lat = 123.0), format)
         assertFalse(content.isEmpty)
         assertNull(content.latitude)
+        assertNull(content.longitude)
         assertFalse(content.hasCoordinates)
-        assertFalse(WidgetContent.from(spot(lon = Double.NaN), format).hasCoordinates)
+
+        val nan = WidgetContent.from(spot(lon = Double.NaN), format)
+        assertNull(nan.latitude)
+        assertNull(nan.longitude)
+        assertFalse(nan.hasCoordinates)
     }
 }

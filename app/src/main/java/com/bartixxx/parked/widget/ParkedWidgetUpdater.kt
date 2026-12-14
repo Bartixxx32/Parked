@@ -32,9 +32,10 @@ object ParkedWidgetUpdater {
     /**
      * Reads the latest spot and redraws every widget instance. All callers go through
      * this single locked path and read the database inside the lock, so the last
-     * refresh always shows the current state. Failures are logged, never thrown.
+     * refresh always shows the current state. Failures are logged and swallowed, or
+     * rethrown when [rethrow] is set so the caller can retry.
      */
-    suspend fun refresh(context: Context) {
+    suspend fun refresh(context: Context, rethrow: Boolean = false) {
         val app = context.applicationContext as ParkedApp
         try {
             mutex.withLock {
@@ -47,6 +48,7 @@ object ParkedWidgetUpdater {
         } catch (e: CancellationException) {
             throw e
         } catch (e: Exception) {
+            if (rethrow) throw e
             app.container.diagnosticsRepository
                 .error(TAG, "Widget update failed: ${e.javaClass.simpleName}: ${e.message}")
         }

@@ -4,7 +4,9 @@ import android.app.Application
 import com.bartixxx.parked.monitor.MonitorWatchdogWorker
 import com.bartixxx.parked.widget.ParkedWidgetUpdater
 import kotlinx.coroutines.delay
+import kotlinx.coroutines.flow.collect
 import kotlinx.coroutines.flow.distinctUntilChanged
+import kotlinx.coroutines.flow.onEach
 import kotlinx.coroutines.flow.retryWhen
 import kotlinx.coroutines.launch
 
@@ -26,13 +28,16 @@ class ParkedApp : Application() {
         container.applicationScope.launch {
             container.parkingRepository.latest
                 .distinctUntilChanged()
+                // Redraw inside the flow so a failed read or redraw is retried as well:
+                // resubscribing makes Room emit the current spot again.
+                .onEach { ParkedWidgetUpdater.refresh(this@ParkedApp, rethrow = true) }
                 .retryWhen { e, attempt ->
                     container.diagnosticsRepository
                         .error("Widget", "Widget observer failed: ${e.javaClass.simpleName}: ${e.message}")
                     delay(WIDGET_RETRY_DELAY_MS * (attempt + 1).coerceAtMost(10))
                     true
                 }
-                .collect { ParkedWidgetUpdater.refresh(this@ParkedApp) }
+                .collect()
         }
     }
 

@@ -221,8 +221,10 @@ dependencies) shows the latest spot: absolute save time, first line of the note,
 - `WidgetContent` maps `ParkingSpot?` to the displayed content (JVM-tested).
 - `ParkedApp` collects `ParkingRepository.latest` (distinct) in `applicationScope` and
   calls `ParkedWidgetUpdater.refresh`, so saves, deletes, delete-all and backup
-  restore are all reflected. A failed observer is logged and resubscribed with a
-  growing delay. `onUpdate` redraws on widget add/restart via `goAsync`.
+  restore are all reflected. The redraw runs inside the flow, so a failed read or
+  redraw is logged and resubscribed with a growing delay. `onUpdate` redraws on
+  widget add/restart via `goAsync`, and the provider also redraws on locale, time
+  zone and clock changes so the formatted save time stays correct.
 - `refresh` reads the latest spot inside a mutex, so concurrent redraws from the
   observer and `onUpdate` can never leave an older spot on screen.
 - The provider is not exported: only the system widget service delivers its updates.
