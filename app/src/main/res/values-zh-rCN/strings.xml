@@ -497,4 +497,11 @@
     <string name="family_scan_prompt">将摄像头对准邀请二维码</string>
     <string name="family_scan_failed">无法读取该二维码，请重试。</string>
     <string name="cd_family_qr">家庭邀请二维码</string>
+
+    <!-- Home screen widget -->
+    <string name="widget_name">Parked 小组件</string>
+    <string name="widget_description">显示最近的停车位置，并可快速步行导航。</string>
+    <string name="widget_title">上次停车位置</string>
+    <string name="widget_empty">尚未保存停车位置。点按以打开 Parked。</string>
+    <string name="widget_open">打开</string>
 </resources>

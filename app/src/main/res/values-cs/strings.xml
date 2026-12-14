@@ -503,4 +503,11 @@
     <string name="family_scan_prompt">Namiřte kameru na QR kód pozvánky</string>
     <string name="family_scan_failed">QR kód se nepodařilo přečíst. Zkuste to znovu.</string>
     <string name="cd_family_qr">QR kód rodinné pozvánky</string>
+
+    <!-- Home screen widget -->
+    <string name="widget_name">Widget Parked</string>
+    <string name="widget_description">Zobrazí poslední místo parkování a rychlou pěší trasu.</string>
+    <string name="widget_title">Naposledy zaparkováno</string>
+    <string name="widget_empty">Zatím není uloženo žádné místo parkování. Klepnutím otevřete Parked.</string>
+    <string name="widget_open">Otevřít</string>
 </resources>

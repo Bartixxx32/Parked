@@ -509,4 +509,11 @@
     <!-- Intents -->
     <string name="parked_car_default">Parked car</string>
     <string name="open_navigation">Open navigation</string>
+
+    <!-- Home screen widget -->
+    <string name="widget_name">Parked widget</string>
+    <string name="widget_description">Shows your last parking spot with quick walking directions.</string>
+    <string name="widget_title">Last parked</string>
+    <string name="widget_empty">No parking spot saved yet. Tap to open Parked.</string>
+    <string name="widget_open">Open</string>
 </resources>
