@@ -499,4 +499,11 @@
     <string name="family_scan_prompt">Kamera auf den Einladungs-QR-Code richten</string>
     <string name="family_scan_failed">Der QR-Code konnte nicht gelesen werden. Versuche es erneut.</string>
     <string name="cd_family_qr">QR-Code der Familieneinladung</string>
+
+    <!-- Home screen widget -->
+    <string name="widget_name">Parked-Widget</string>
+    <string name="widget_description">Zeigt deinen letzten Parkplatz mit direktem Zugriff auf die Fußgängernavigation.</string>
+    <string name="widget_title">Zuletzt geparkt</string>
+    <string name="widget_empty">Noch kein Parkplatz gespeichert. Tippen, um Parked zu öffnen.</string>
+    <string name="widget_open">Öffnen</string>
 </resources>

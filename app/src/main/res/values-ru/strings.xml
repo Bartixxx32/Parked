@@ -503,4 +503,11 @@
     <string name="family_scan_prompt">Наведите камеру на QR-код приглашения</string>
     <string name="family_scan_failed">Не удалось прочитать QR-код. Попробуйте ещё раз.</string>
     <string name="cd_family_qr">QR-код семейного приглашения</string>
+
+    <!-- Home screen widget -->
+    <string name="widget_name">Виджет Parked</string>
+    <string name="widget_description">Показывает последнее место парковки и быстрый пеший маршрут.</string>
+    <string name="widget_title">Последнее место парковки</string>
+    <string name="widget_empty">Место парковки ещё не сохранено. Нажмите, чтобы открыть Parked.</string>
+    <string name="widget_open">Открыть</string>
 </resources>

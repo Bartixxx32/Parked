@@ -212,6 +212,25 @@ account. Distance and bearing are calculated with `Location.distanceBetween` bet
 current position and the selected (or latest) spot. The target is shown in metres,
 degrees and a cardinal direction.
 
+## Home screen widget
+
+A plain `AppWidgetProvider` + `RemoteViews` widget (`widget/` package, no extra
+dependencies) shows the latest spot: absolute save time, first line of the note, a
+"Walk" and an "Open" button. Because the time is absolute, `updatePeriodMillis` is 0.
+
+- `WidgetContent` maps `ParkingSpot?` to the displayed content (JVM-tested).
+- `ParkedApp` collects `ParkingRepository.latest` (distinct) in `applicationScope` and
+  calls `ParkedWidgetUpdater.refresh`, so saves, deletes, delete-all and backup
+  restore are all reflected. A failed observer is logged and resubscribed with a
+  growing delay. `onUpdate` redraws on widget add/restart via `goAsync`.
+- `refresh` reads the latest spot inside a mutex, so concurrent redraws from the
+  observer and `onUpdate` can never leave an older spot on screen.
+- The provider is not exported: only the system widget service delivers its updates.
+- "Walk" is a `PendingIntent.getActivity` to the invisible, non-exported
+  `WidgetNavigateActivity`, which calls `AppIntents.navigateTo(..., walking = true)` and
+  finishes (receivers may not start activities in the background on Android 10+).
+- Failures are written to the in-app diagnostics log.
+
 ## Localization
 
 The UI, notifications and user-facing errors are localized in English (default),

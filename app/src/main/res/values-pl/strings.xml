@@ -513,4 +513,11 @@
     <!-- Intencje -->
     <string name="parked_car_default">Zaparkowane auto</string>
     <string name="open_navigation">Otwórz nawigację</string>
+
+    <!-- Home screen widget -->
+    <string name="widget_name">Widżet Parked</string>
+    <string name="widget_description">Pokazuje ostatnie miejsce parkingowe i szybką trasę pieszą.</string>
+    <string name="widget_title">Ostatnio zaparkowano</string>
+    <string name="widget_empty">Brak zapisanego miejsca parkingowego. Dotknij, aby otworzyć Parked.</string>
+    <string name="widget_open">Otwórz</string>
 </resources>

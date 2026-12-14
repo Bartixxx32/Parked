@@ -32,6 +32,7 @@ dependencies — no Google Play Services.
   delay to expire — so the point reflects where the car was parked, not where you walked
   during those 15 seconds.
 - Reconnecting during the countdown cancels the save.
+- Home screen widget (4x2, resizable) showing the latest spot with one-tap walking directions.
 - Duplicate protection: one save per connection cycle, a unique `cycleId` in the
   database and a minimum interval between automatic saves.
 - Location: the platform fused provider on Android 12+ plus system GPS and network

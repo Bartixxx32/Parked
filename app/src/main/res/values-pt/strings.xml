@@ -499,4 +499,11 @@
     <string name="family_scan_prompt">Aponte a câmara para o código QR do convite</string>
     <string name="family_scan_failed">Não foi possível ler esse código QR. Tente novamente.</string>
     <string name="cd_family_qr">Código QR do convite de família</string>
+
+    <!-- Home screen widget -->
+    <string name="widget_name">Widget do Parked</string>
+    <string name="widget_description">Mostra onde estacionou pela última vez e permite iniciar a navegação a pé.</string>
+    <string name="widget_title">Último estacionamento</string>
+    <string name="widget_empty">Nenhum local guardado ainda. Toque para abrir o Parked.</string>
+    <string name="widget_open">Abrir</string>
 </resources>

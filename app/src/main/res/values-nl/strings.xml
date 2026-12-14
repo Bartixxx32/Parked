@@ -499,4 +499,11 @@
     <string name="family_scan_prompt">Richt de camera op de uitnodigings-QR-code</string>
     <string name="family_scan_failed">Die QR-code kon niet worden gelezen. Probeer het opnieuw.</string>
     <string name="cd_family_qr">QR-code voor gezinsuitnodiging</string>
+
+    <!-- Home screen widget -->
+    <string name="widget_name">Parked-widget</string>
+    <string name="widget_description">Toont je laatste parkeerplek en laat je direct een looproute starten.</string>
+    <string name="widget_title">Laatst geparkeerd</string>
+    <string name="widget_empty">Nog geen parkeerplek opgeslagen. Tik om Parked te openen.</string>
+    <string name="widget_open">Openen</string>
 </resources>
