@@ -36,6 +36,7 @@ LOCALES = [
     ("zh-CN", "values-zh-rCN"),
     ("nl-NL", "values-nl"),
     ("cs-CZ", "values-cs"),
+    ("tr-TR", "values-tr"),
 ]
 
 LABEL_KEYS = (

@@ -15,7 +15,7 @@ FUNCTIES
 • Ingebouwde kompas met richting en afstand tot de gekozen plek
 • Geschiedenis exporteren naar JSON, CSV of GPX
 • Diagnosescherm met servicestatus, machtigingen, GPS-test en lokale logboeken
-• Interface beschikbaar in 12 talen: Engels, Pools, Duits, Frans, Spaans, Italiaans, Portugees, Russisch, Oekraïens, Vereenvoudigd Chinees, Nederlands en Tsjechisch
+• Interface beschikbaar in 13 talen: Engels, Pools, Duits, Frans, Spaans, Italiaans, Portugees, Russisch, Oekraïens, Vereenvoudigd Chinees, Nederlands, Tsjechisch en Turks
 
 BETROUWBAARHEID
 Parked draait als voorgronddienst zodat Android op de achtergrond blijft bewaken. Schakel voor het beste resultaat batterijoptimalisatie voor de app uit en zet automatisch starten aan op telefoons met agressief energiebeheer (bijvoorbeeld ColorOS). Herstart en app-updates worden automatisch afgehandeld waar het systeem dat toestaat.

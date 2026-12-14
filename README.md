@@ -13,8 +13,8 @@ account.
 location. New family groups are end-to-end encrypted; the server stores only ciphertext
 and technical metadata, and never receives the group key.
 
-The app is available in **12 languages** (English, Polish, German, French, Spanish,
-Italian, Portuguese, Russian, Ukrainian, Simplified Chinese, Dutch and Czech); the
+The app is available in **13 languages** (English, Polish, German, French, Spanish,
+Italian, Portuguese, Russian, Ukrainian, Simplified Chinese, Dutch, Czech and Turkish); the
 language follows the phone settings.
 It is prepared for [F-Droid](https://f-droid.org/) and uses only free and open source
 dependencies — no Google Play Services.
@@ -333,7 +333,7 @@ app/src/main/java/com/bartixxx/parked/
 
 ## F-Droid
 
-F-Droid metadata lives in `fastlane/metadata/android/` (the same 12 languages) and the
+F-Droid metadata lives in `fastlane/metadata/android/` (the same 13 languages) and the
 recipe is prepared in [docs/FDROID.md](docs/FDROID.md). The app uses reproducible builds:
 F-Droid rebuilds the tagged source and publishes the APK signed with the upstream key.
 

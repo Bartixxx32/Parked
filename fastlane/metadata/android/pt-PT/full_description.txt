@@ -15,7 +15,7 @@ FUNCIONALIDADES
 • Bússola integrada com direção e distância até ao local selecionado
 • Exportação do histórico para JSON, CSV ou GPX
 • Ecrã de diagnóstico com estado do serviço, permissões, teste de GPS e registos locais
-• Interface disponível em 12 idiomas: inglês, polaco, alemão, francês, espanhol, italiano, português, russo, ucraniano, chinês simplificado, neerlandês e checo
+• Interface disponível em 13 idiomas: inglês, polaco, alemão, francês, espanhol, italiano, português, russo, ucraniano, chinês simplificado, neerlandês, checo e turco
 
 FIABILIDADE
 O Parked usa um serviço em primeiro plano para que o Android continue a monitorizar em segundo plano. Para melhores resultados, desative a otimização de bateria da aplicação e ative o arranque automático em telefones com gestão de energia agressiva (por exemplo, ColorOS). O reinício do telefone e a atualização da aplicação são tratados automaticamente quando o sistema o permite.
