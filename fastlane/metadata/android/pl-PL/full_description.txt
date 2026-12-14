@@ -15,7 +15,7 @@ NAJWAŻNIEJSZE FUNKCJE
 • Wbudowany kompas pokazujący kierunek i odległość do wybranego miejsca
 • Eksport historii do JSON, CSV lub GPX
 • Ekran diagnostyki ze stanem usługi, uprawnieniami, testem GPS i lokalnymi logami
-• Interfejs w 12 językach: angielskim, polskim, niemieckim, francuskim, hiszpańskim, włoskim, portugalskim, rosyjskim, ukraińskim, chińskim uproszczonym, niderlandzkim i czeskim
+• Interfejs w 13 językach: angielskim, polskim, niemieckim, francuskim, hiszpańskim, włoskim, portugalskim, rosyjskim, ukraińskim, chińskim uproszczonym, niderlandzkim, czeskim i tureckim
 
 NIEZAWODNOŚĆ
 Parked korzysta z usługi pierwszoplanowej, dzięki czemu Android może monitorować połączenie w tle. Dla najlepszych efektów wyłącz optymalizację baterii dla aplikacji i włącz autostart na telefonach z agresywnym zarządzaniem energią (np. ColorOS). Restart po ponownym uruchomieniu telefonu i po aktualizacji aplikacji jest obsługiwany automatycznie, o ile system na to pozwala.

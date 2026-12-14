@@ -15,7 +15,7 @@ FUNCIONES
 • Brújula integrada con rumbo y distancia a la plaza seleccionada
 • Exportación del historial a JSON, CSV o GPX
 • Pantalla de diagnóstico con estado del servicio, permisos, prueba de GPS y registros locales
-• Interfaz disponible en 12 idiomas: inglés, polaco, alemán, francés, español, italiano, portugués, ruso, ucraniano, chino simplificado, neerlandés y checo
+• Interfaz disponible en 13 idiomas: inglés, polaco, alemán, francés, español, italiano, portugués, ruso, ucraniano, chino simplificado, neerlandés, checo y turco
 
 FIABILIDAD
 Parked usa un servicio en primer plano para que Android siga supervisando en segundo plano. Para obtener mejores resultados, desactiva la optimización de batería de la app y activa el inicio automático en teléfonos con gestión de energía agresiva (por ejemplo, ColorOS). El reinicio del teléfono y la actualización de la app se gestionan automáticamente cuando el sistema lo permite.

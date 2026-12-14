@@ -15,7 +15,7 @@ FUNKCE
 • Vestavěný kompas se směrem a vzdáleností k vybranému místu
 • Export historie do JSON, CSV nebo GPX
 • Obrazovka diagnostiky se stavem služby, oprávněními, testem GPS a místními protokoly
-• Rozhraní ve 12 jazycích: angličtina, polština, němčina, francouzština, španělština, italština, portugalština, ruština, ukrajinština, zjednodušená čínština, nizozemština a čeština
+• Rozhraní ve 13 jazycích: angličtina, polština, němčina, francouzština, španělština, italština, portugalština, ruština, ukrajinština, zjednodušená čínština, nizozemština, čeština a turečtina
 
 SPOLEHLIVOST
 Parked běží jako služba v popředí, aby Android mohl sledovat spojení na pozadí. Pro nejlepší výsledek vypněte optimalizaci baterie pro aplikaci a zapněte automatické spouštění na telefonech s agresivní správou energie (například ColorOS). Restart telefonu a aktualizace aplikace se obnoví automaticky, pokud to systém dovolí.

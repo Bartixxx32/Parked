@@ -1,0 +1,29 @@
+Telefonunuzun araç radyosuyla Bluetooth bağlantısı kesildiğinde Parked park yerinizi otomatik olarak kaydeder. Hesap yok, reklam yok — veriler cihazda kalır, kaynak kodu açıktır ve isteğe bağlı bir aile modu vardır.
+
+NASIL ÇALIŞIR
+1. Telefonunuzu sistemin Bluetooth ayarlarından araç radyosuyla eşleyin.
+2. Uygulamada radyoyu seçin ve izlemeyi açın.
+3. Radyoyla bağlantı kesildiğinde uygulama konumu hemen alır ve ayarlanabilir bir gecikmeden sonra kaydeder. Geri sayım sırasında yeniden bağlanırsanız kayıt iptal edilir.
+
+ÖNE ÇIKAN ÖZELLİKLER
+• Bluetooth bağlantısı kesilince park yerini otomatik kaydetme
+• Konum bağlantının kesildiği anda alınır, bu yüzden araçtan uzaklaşmanız işareti kaydırmaz
+• Şu anki konumu elle kaydetme, koordinatları elle girme ve park yerini haritadan seçme
+• Tarih, koordinatlar, doğruluk, konum kaynağı, not ve isteğe bağlı fotoğraf içeren geçmiş
+• Tüm park yerlerini işaretleyen ve doğruluk çemberi gösteren OpenStreetMap haritası
+• Varsayılan olarak kapalı, isteğe bağlı aile modu: her araca bir etiket verin (model veya plaka) ve davet koduyla bir gruba yalnızca son park yerini paylaşın
+• Seçilen park yerinin yönünü ve uzaklığını gösteren yerleşik pusula
+• Geçmişi JSON, CSV veya GPX olarak dışa aktarma
+• Servis durumu, izinler, GPS testi ve yerel kayıtlar içeren tanılama ekranı
+• 13 dilde arayüz: İngilizce, Lehçe, Almanca, Fransızca, İspanyolca, İtalyanca, Portekizce, Rusça, Ukraynaca, Basitleştirilmiş Çince, Felemenkçe, Çekçe ve Türkçe
+
+GÜVENİLİRLİK
+Parked, Android'in izlemeyi arka planda sürdürmesi için bir ön plan servisi çalıştırır. En iyi sonuç için uygulamanın pil optimizasyonunu kapatın ve güç yönetimi agresif olan telefonlarda (örneğin ColorOS) otomatik başlatmayı açın. Sistem izin verdiği ölçüde, yeniden başlatma ve uygulama güncellemesinden sonra izleme kendiliğinden yeniden başlar.
+
+GİZLİLİK
+Koordinatlar, notlar ve fotoğraflar yalnızca cihazınızda saklanır. Uygulamada hesap, analitik veya telemetri yoktur. Aile modu olmadan konumunuzu asla yüklemez; tek ağ trafiği, harita ekranı açıkken OpenStreetMap harita parçalarının indirilmesidir. Aile modu isteğe bağlıdır ve uçtan uca şifrelidir: bir grup oluşturduğunuzda veya bir gruba katıldığınızda uygulama yapılandırılmış aile sunucusuna yalnızca şifrelenmiş son koordinatlarınızı, doğruluğu, araç etiketini ve zaman bilgisini gönderir. Notlar ve geçmiş telefonda kalır. Bir park yeri fotoğrafı yalnızca siz açıkça “Aileye gönder” seçeneğine dokunduğunuzda telefondan çıkar; şifrelenir, geçici olarak saklanır ve tüm aile telefonları indirdikten sonra (veya en geç 24 saat sonra) sunucudan silinir. Genel sunucu hazır olarak çalışır; sunucu tarafı açık kaynaktır ve kendiniz barındırabilirsiniz, adresini Ayarlar → Aile → Sunucu bölümüne girmeniz yeterlidir.
+
+GEREKSİNİMLER
+Android 10 veya daha yeni. Otomatik kayıt için Bluetooth, konum ve arka planda konum izinleri gerekir.
+
+Parked, GNU GPL v3.0 lisansıyla dağıtılan özgür ve açık kaynaklı bir yazılımdır.

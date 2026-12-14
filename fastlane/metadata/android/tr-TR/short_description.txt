@@ -1,0 +1,1 @@
+Araç radyosuyla bağlantı kesilince park yerinizi otomatik kaydeder.

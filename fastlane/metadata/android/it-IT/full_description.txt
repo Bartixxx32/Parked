@@ -15,7 +15,7 @@ FUNZIONI
 • Bussola integrata con direzione e distanza dal parcheggio selezionato
 • Esportazione della cronologia in JSON, CSV o GPX
 • Schermata di diagnostica con stato del servizio, autorizzazioni, test GPS e log locali
-• Interfaccia disponibile in 12 lingue: inglese, polacco, tedesco, francese, spagnolo, italiano, portoghese, russo, ucraino, cinese semplificato, olandese e ceco
+• Interfaccia disponibile in 13 lingue: inglese, polacco, tedesco, francese, spagnolo, italiano, portoghese, russo, ucraino, cinese semplificato, olandese, ceco e turco
 
 AFFIDABILITÀ
 Parked usa un servizio in primo piano per consentire ad Android di continuare il monitoraggio in background. Per ottenere i migliori risultati disattiva l’ottimizzazione della batteria per l’app e abilita l’avvio automatico sui telefoni con gestione energetica aggressiva (ad esempio ColorOS). Il riavvio del telefono e l’aggiornamento dell’app sono gestiti automaticamente quando il sistema lo consente.

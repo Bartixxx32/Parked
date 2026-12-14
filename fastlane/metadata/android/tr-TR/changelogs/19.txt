@@ -1,0 +1,1 @@
+Google Haritalar kullanılamadığında yaya yol tarifi artık OsmAnd, Organic Maps veya yüklü başka bir navigasyon uygulamasında açılıyor. Küçük kararlılık düzeltmeleri.
